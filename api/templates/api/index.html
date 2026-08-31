@@ -1,0 +1,50 @@
+{% extends 'api/base.html' %}
+
+{% block title %}Inicio - DevSolutions{% endblock %}
+
+{% block content %}
+<div class="header-box text-center mb-4">
+    Bienvenido a la plataforma de gestión y aprovisionamiento tecnológico
+</div>
+
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm border">
+    <div class="container-fluid py-3">
+        <h1 class="display-6 fw-bold text-dark">Soluciones de Software a Medida</h1>
+        <p class="col-md-9 fs-5 text-muted mt-3">
+            Plataforma centralizada para la administración de desarrolladores, proyectos de software y consumo asíncrono de APIs mediante Django REST Framework.
+        </p>
+        <hr class="my-4">
+        <div class="d-flex gap-3">
+            <a href="{% url 'servicios' %}" class="btn btn-accent btn-lg px-4">Ir a Servicios</a>
+            <a href="{% url 'contacto' %}" class="btn btn-outline-dark btn-lg px-4">Contáctanos</a>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mt-2">
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">🚀 API RESTful</h5>
+                <p class="card-text text-muted">Endpoints optimizados para operaciones CRUD con serializadores seguros y respuestas en formato JSON.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">🛡️ Arquitectura Segura</h5>
+                <p class="card-text text-muted">Integración de tokens CSRF y enmascaramiento de endpoints mediante controladores desacoplados.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">⚡ Render Dinámico</h5>
+                <p class="card-text text-muted">Consumo asíncrono de recursos con JavaScript Fetch para una experiencia de usuario sin recargas.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
